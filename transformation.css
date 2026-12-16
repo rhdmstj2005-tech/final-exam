@@ -1,0 +1,57 @@
+/* Isolated 14th scene — existing slide stylesheet is not modified. */
+#scene-14{height:520svh;position:relative;scroll-snap-align:start;scroll-snap-stop:normal;background:#000;color:#eeeedf;}
+#scene-14 .transform-sticky{position:sticky;top:0;height:100svh;display:grid;place-items:center;overflow:hidden;}
+#scene-14 .transform-board{position:relative;isolation:isolate;overflow:hidden;background:#000;width:min(100vw,177.7778svh);height:min(100svh,56.25vw);font-family:"Courier New",monospace;}
+#scene-14 .transform-corner{position:absolute;width:6%;height:10.5%;border-color:#eeeedf;border-style:solid;z-index:5;pointer-events:none}
+#scene-14 .transform-corner:before{content:"";position:absolute;width:clamp(5px,.62vw,10px);height:clamp(5px,.62vw,10px);border-radius:50%;background:#eeeedf}
+#scene-14 .tl{left:3.2%;top:5.4%;border-width:1px 0 0 1px}#scene-14 .tl:before{left:-1.45vw;top:-1.2vw}
+#scene-14 .tr{right:3.2%;top:5.4%;border-width:1px 1px 0 0}#scene-14 .tr:before{right:-1.45vw;top:-1.2vw}
+#scene-14 .bl{left:3.2%;bottom:5.4%;border-width:0 0 1px 1px}#scene-14 .bl:before{left:-1.45vw;bottom:-1.2vw}
+#scene-14 .br{right:3.2%;bottom:5.4%;border-width:0 1px 1px 0}#scene-14 .br:before{right:-1.45vw;bottom:-1.2vw}
+#scene-14 h2{position:absolute;top:4.8%;left:10%;right:10%;text-align:center;font-size:clamp(14px,3vw,52px);font-weight:400;line-height:1.15;margin:0;letter-spacing:-.055em;z-index:3}
+#scene-14 .transform-canvas{position:absolute;left:22%;top:13%;width:56%;height:72%;z-index:1;display:block;outline:none;cursor:grab;touch-action:pan-y}
+#scene-14 .transform-canvas:active{cursor:grabbing}
+#scene-14 .transform-copy{position:absolute;left:7.5%;top:36%;width:22%;z-index:3;pointer-events:none}
+#scene-14 .transform-index{font:clamp(9px,1.12vw,15px)/1.4 "Courier New",monospace;color:#b7c85c;letter-spacing:.04em}
+#scene-14 .transform-copy h3{font-weight:400;font-size:clamp(12px,1.65vw,27px);margin:10px 0 12px;line-height:1.05;letter-spacing:-.06em}
+#scene-14 .transform-copy p{margin:0;font-family:Arial,sans-serif;font-size:clamp(10px,1.12vw,17px);line-height:1.6;word-break:keep-all;color:#d1d1c5}
+#scene-14 .transform-reference{position:absolute;right:7.5%;top:28%;width:15%;height:44%;margin:0;z-index:3;display:flex;flex-direction:column;gap:8px;justify-content:center}
+#scene-14 .transform-reference img{width:100%;height:80%;object-fit:contain;object-position:center;display:block}
+#scene-14 .transform-reference figcaption{font:clamp(8px,.92vw,13px)/1.4 "Courier New",monospace;color:#92938c}
+#scene-14 .transform-stagebar{position:absolute;left:9%;right:9%;bottom:9%;z-index:4;}
+#scene-14 .transform-track{height:1px;background:#55564e;position:relative;margin-bottom:10px;}
+#scene-14 .transform-fill{height:100%;width:0;background:#b7c85c;position:absolute;left:0;top:0}
+#scene-14 .transform-stages{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+#scene-14 .transform-stage{position:relative;border:0;background:transparent;padding:5px 2px 0;text-align:left;color:#82837c;font-family:inherit;font-size:clamp(8px,.96vw,14px);cursor:pointer;white-space:nowrap}
+#scene-14 .transform-stage:before{content:"";position:absolute;top:-13px;left:0;width:5px;height:5px;border-radius:50%;background:#77796e}
+#scene-14 .transform-stage:last-child{text-align:right}#scene-14 .transform-stage:last-child:before{left:auto;right:0}
+#scene-14 .transform-stage.active,#scene-14 .transform-stage:hover,#scene-14 .transform-stage:focus-visible{color:#eeeedf}
+#scene-14 .transform-stage.active:before{background:#b7c85c;box-shadow:0 0 8px #b7c85c}
+#scene-14 .transform-hint{position:absolute;left:25%;right:25%;bottom:16.8%;text-align:center;font:clamp(8px,.9vw,13px)/1.3 "Courier New",monospace;letter-spacing:.04em;color:#a5a69a;z-index:2;pointer-events:none}
+#scene-14 .transform-fallback{display:none;position:absolute;left:30%;top:17%;width:40%;height:60%;object-fit:contain;z-index:1}
+#scene-14.no-webgl .transform-canvas{display:none}
+#scene-14.no-webgl .transform-fallback{display:block}
+@media(max-width:720px) and (orientation:portrait){
+ #scene-14 .transform-board{width:100vw;height:100svh;max-height:calc(100svh - 12px)}
+ #scene-14 h2{font-size:clamp(17px,5.1vw,27px);top:7.4%}
+ #scene-14 .transform-corner{width:12%;height:5.5%}#scene-14 .tl,#scene-14 .tr{top:4%}#scene-14 .bl,#scene-14 .br{bottom:3%}
+ #scene-14 .transform-canvas{left:5%;width:90%;top:15%;height:53%}
+ #scene-14 .transform-copy{left:8%;top:68%;width:58%}
+ #scene-14 .transform-copy h3{font-size:18px;margin:5px 0}
+ #scene-14 .transform-copy p{font-size:11px;line-height:1.4}
+ #scene-14 .transform-index{font-size:10px}
+ #scene-14 .transform-reference{right:8%;top:66%;width:23%;height:17%;gap:2px;justify-content:flex-start}
+ #scene-14 .transform-reference figcaption{font-size:8px}
+ #scene-14 .transform-hint{bottom:33%;font-size:9px;left:8%;right:8%}
+ #scene-14 .transform-stagebar{bottom:7%;left:8%;right:8%} 
+ #scene-14 .transform-stage{font-size:9px;white-space:normal}
+ #scene-14 .transform-fallback{left:12%;width:76%;height:47%;top:16%}
+}
+#scene-14 .transform-stages{display:block;position:relative;height:2.2em}
+#scene-14 .transform-stage{position:absolute;top:0;transform:translateX(-50%);text-align:center;}
+#scene-14 .transform-stage:before{left:50%;transform:translateX(-50%)}
+#scene-14 .transform-stage:first-child{transform:none;text-align:left}
+#scene-14 .transform-stage:first-child:before{left:0;transform:none}
+#scene-14 .transform-stage:last-child{transform:translateX(-100%);text-align:right}
+#scene-14 .transform-stage:last-child:before{right:0;left:auto;transform:none}
+@media(max-width:720px) and (orientation:portrait){#scene-14 .transform-stage{max-width:24%;overflow-wrap:anywhere;line-height:1.1}}
